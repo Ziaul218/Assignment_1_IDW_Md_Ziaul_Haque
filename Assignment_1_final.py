@@ -2,7 +2,7 @@ import math
 
 
 def idw(grid):
-    p = 3
+    p = 2
 
 # here p is the power parameter and its value can be any integer number as per the requirement
 
